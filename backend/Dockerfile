@@ -23,4 +23,5 @@ HEALTHCHECK --interval=30s --timeout=5s --start-period=15s --retries=3 \
 CMD python manage.py migrate \
     && python manage.py collectstatic --noinput \
     && python manage.py seed_demo \
+    && (python manage.py createsuperuser --noinput || true) \
     && gunicorn config.wsgi:application --bind 0.0.0.0:8000 --workers 3
