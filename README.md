@@ -12,7 +12,8 @@ CSV reports.
 | Backend API (Django REST) | Implemented, 28 tests passing in CI |
 | Admin UI (Nuxt 3, ar/en) | Implemented, built in CI |
 | Docker (compose + CI docker smoke) | Implemented |
-| Deployment | In progress — links will be added here once live |
+| API (Render, Free) | Live: https://brand-finance.onrender.com |
+| Admin UI (Vercel) | Deploying — link added once verified |
 
 ## Stack
 
