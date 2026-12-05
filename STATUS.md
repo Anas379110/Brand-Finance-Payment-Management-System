@@ -12,3 +12,8 @@
 - [ ] Visual verification on the live site
 - [ ] Portfolio card
 - [ ] LinkedIn post + Projects entry
+
+## Deployment notes
+
+- Vercel project settings must define `NUXT_PUBLIC_API_BASE_URL=https://brand-finance.onrender.com/api/v1` (Production) before building, otherwise the UI falls back to `http://localhost:8000/api/v1`.
+- Render service env: `DATABASE_URL` (Neon), `REDIS_URL` (Upstash), `DJANGO_SECRET_KEY`, `DJANGO_SUPERUSER_*` for first-boot admin creation.
